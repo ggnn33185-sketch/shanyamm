@@ -465,15 +465,21 @@ body{
   .wish.is-in .wish__heroWrap::before{ animation:none; opacity:.9; }
   .wish.is-in .wish__heroWrap::after{ animation:none; opacity:0; }
 }
-/* Mobile Responsive Fix */
-@media (max-width: 600px) {
-  .scene {
-    transform: scale(0.75);
-    transform-origin: center center;
+/* Strict Mobile Responsive Fix */
+@media screen and (max-width: 600px) {
+  body {
+    overflow-x: hidden !important;
   }
   
+  .scene {
+    transform: scale(0.55) !important;
+    transform-origin: center top !important;
+    margin: 0 auto !important;
+    width: 100vw !important;
+  }
+
   canvas#tree {
-    max-width: 100vw;
-    height: auto;
+    max-width: 100% !important;
+    height: auto !important;
   }
 }
