@@ -14,9 +14,16 @@
 
   <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="./birthday.css" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-</head>
-<body>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "gsap": "https://esm.sh/gsap"
+    }
+  }
+</script>
+<head/>
+  <body>
   <main class="scene">
 
     <!-- The tree world (Act 4). One canvas; it stays transparent until the
